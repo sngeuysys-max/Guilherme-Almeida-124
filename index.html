@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guilherme Almeida | Desenvolvedor Web</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500&family=Cormorant+Garamond:wght@300;400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <h1>Guilherme Almeida</h1>
+  <div class="menu" id="menuBtn">⋮</div>
+</header>
+
+<nav class="nav-menu" id="navMenu">
+  <a href="#inicio">Começo</a>
+  <a href="#sobre">Sobre mim</a>
+  <a href="#projetos">Projetos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="inicio" class="hero">
+  <div class="hero-content">
+    <small>DESENVOLVEDOR WEB</small>
+    <h2>Guilherme Almeida</h2>
+    <p>"Soluções digitais modernas e funcionais"</p>
+    <a href="#projetos" class="btn">VER PROJETOS</a>
+  </div>
+
+  <div class="scroll-indicator">
+    Scroll
+    <span>↓</span>
+  </div>
+</section>
+
+<section id="sobre" class="section">
+  <small>SOBRE MIM</small>
+  <h3>Quem sou eu</h3>
+
+  <div class="about-text">
+    Sou desenvolvedor web focado em criar sites modernos, rápidos e bem estruturados.
+    Trabalho com HTML, CSS e JavaScript, sempre buscando performance, animações suaves
+    e uma experiência profissional para o cliente final.
+  </div>
+</section>
+
+<section id="projetos" class="projects">
+  <small>PROJETOS</small>
+  <h3>Soluções Desenvolvidas</h3>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <h4>Landing Pages</h4>
+      <p>Páginas focadas em conversão, rápidas e bem estruturadas.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>Sites Institucionais</h4>
+      <p>Presença digital profissional para empresas.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>Portfólios</h4>
+      <p>Sites modernos para profissionais se destacarem.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>Interfaces Modernas</h4>
+      <p>Layouts limpos com foco em experiência do usuário.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contact-section">
+  <small>CONTATO</small>
+  <h3>Vamos Criar Juntos</h3>
+
+  <div class="contact-box">
+    <a class="contact-item" href="https://www.instagram.com/guilhermeweb23" target="_blank">
+      Instagram<br><strong>@guilhermeweb23</strong>
+    </a>
+
+    <a class="contact-item" href="https://wa.me/559885399076" target="_blank">
+      WhatsApp<br><strong>+55 98 8539-9076</strong>
+    </a>
+
+    <a class="contact-item" href="mailto:guilhermealmeidam677@gmail.com">
+      Email<br><strong>guilhermealmeidam677@gmail.com</strong>
+    </a>
+  </div>
+</section>
+
+<footer>
+  Guilherme Almeida — Desenvolvimento Web<br>
+  © 2026 Todos os direitos reservados
+</footer>
+
+<script>
+/* MENU */
+const menuBtn = document.getElementById('menuBtn');
+const navMenu = document.getElementById('navMenu');
+
+menuBtn.onclick = () => {
+  navMenu.style.display =
+    navMenu.style.display === 'flex' ? 'none' : 'flex';
+};
+
+/* ANIMAÇÕES */
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    entry.target.classList.toggle('show', entry.isIntersecting);
+  });
+},{threshold:0.15});
+
+document.querySelectorAll(
+  '.hero-content,.section,.about-text,.project-card,.contact-item'
+).forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>

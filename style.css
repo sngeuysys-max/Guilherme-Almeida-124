@@ -1,0 +1,248 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0b0b0b;
+  color:#fff;
+  font-family:'Inter',sans-serif;
+  overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 24px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:100;
+  background:linear-gradient(to bottom,rgba(0,0,0,.6),transparent);
+}
+
+header h1{
+  font-family:'Playfair Display',serif;
+  font-size:18px;
+  font-weight:400;
+}
+
+.menu{
+  font-size:26px;
+  cursor:pointer;
+}
+
+/* MENU */
+.nav-menu{
+  position:fixed;
+  top:70px;
+  right:24px;
+  background:#111;
+  border:1px solid #222;
+  display:none;
+  flex-direction:column;
+  min-width:160px;
+  z-index:200;
+}
+
+.nav-menu a{
+  padding:14px 20px;
+  text-decoration:none;
+  color:#fff;
+  transition:.3s;
+}
+
+.nav-menu a:hover{
+  background:#fff;
+  color:#000;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.hero-content{
+  max-width:90%;
+}
+
+.hero small{
+  font-family:'Cormorant Garamond',serif;
+  font-size:11px;
+  letter-spacing:3px;
+  opacity:.7;
+}
+
+.hero h2{
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  font-weight:400;
+  margin:14px 0;
+}
+
+.hero p{
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:16px;
+  opacity:.8;
+}
+
+.btn{
+  margin-top:28px;
+  display:inline-block;
+  padding:14px 28px;
+  border:1px solid rgba(255,255,255,.6);
+  color:#fff;
+  font-size:12px;
+  letter-spacing:2px;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.btn:hover{
+  background:#fff;
+  color:#000;
+}
+
+/* SCROLL */
+.scroll-indicator{
+  position:absolute;
+  bottom:24px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:12px;
+  opacity:.6;
+}
+
+.scroll-indicator span{
+  display:block;
+  margin-top:6px;
+  animation:arrow 1.5s infinite;
+}
+
+@keyframes arrow{
+  0%{transform:translateY(0);opacity:.2;}
+  50%{transform:translateY(8px);opacity:1;}
+  100%{transform:translateY(0);opacity:.2;}
+}
+
+/* SEÇÕES */
+.section{
+  padding:120px 24px;
+  text-align:center;
+}
+
+.section small{
+  font-family:'Cormorant Garamond',serif;
+  font-size:11px;
+  letter-spacing:3px;
+  opacity:.45;
+}
+
+.section h3{
+  font-family:'Playfair Display',serif;
+  font-size:34px;
+  font-weight:400;
+  margin-top:16px;
+}
+
+.about-text{
+  max-width:700px;
+  margin:40px auto 0;
+  font-size:15px;
+  line-height:1.7;
+  opacity:.8;
+}
+
+/* PROJETOS */
+.projects{
+  padding:140px 24px;
+  text-align:center;
+}
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:30px;
+  max-width:900px;
+  margin:80px auto 0;
+}
+
+.project-card{
+  border:1px solid #222;
+  padding:40px 30px;
+}
+
+.project-card h4{
+  font-family:'Playfair Display',serif;
+  font-size:20px;
+  font-weight:500;
+  margin-bottom:12px;
+}
+
+.project-card p{
+  font-size:14px;
+  opacity:.75;
+  line-height:1.6;
+}
+
+/* CONTATO */
+.contact-section{
+  padding:140px 24px;
+  text-align:center;
+}
+
+.contact-box{
+  display:grid;
+  gap:30px;
+  max-width:520px;
+  margin:60px auto 0;
+}
+
+.contact-item{
+  text-decoration:none;
+  color:#fff;
+  border:1px solid #222;
+  padding:40px;
+  font-size:14px;
+  opacity:.85;
+  transition:.4s ease;
+}
+
+.contact-item:hover{
+  background:#fff;
+  color:#000;
+  transform:translateY(-4px);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:60px 20px;
+  border-top:1px solid #1f1f1f;
+  font-size:13px;
+  color:#777;
+}
+
+/* ANIMAÇÕES */
+.hero-content,
+.section,
+.about-text,
+.project-card,
+.contact-item{
+  opacity:0;
+  transform:translateY(40px);
+  transition:.8s ease;
+}
+
+.show{
+  opacity:1;
+  transform:translateY(0);
+}
